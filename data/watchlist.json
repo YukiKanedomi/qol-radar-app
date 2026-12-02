@@ -1,40 +1,15 @@
 [
   {
-    "name": "YA-MAN メディカラダウォーク（座ったまま歩行再現EMS）",
-    "genre": "health",
-    "note": "通販レビュー数件のみで、独立した実使用ブログ・専門家評価が無い。EMS機器で効果の裏取りも弱い（11/30再確認: 独立した実使用レビューは依然出ず）（12/2再確認: 依然出ず）",
-    "sources": [
-      "https://kaden.watch.impress.co.jp/docs/news/1309246.html",
-      "https://shopping.yahoo.co.jp/products/0ba44f968f"
-    ],
-    "firstSeen": "2026-11-29",
-    "lastChecked": "2026-12-02",
-    "tries": 4
-  },
-  {
-    "name": "マーナ 極 お米とぎ（K679W）",
-    "genre": "housework",
-    "note": "ROOMIEの実使用レビュー1件（GetNaviは転載）とLifehacker紹介(2020)のみ。独立した実使用評価がもう1件欲しい。2合まで向き・3合は重い（12/2再確認: 新しいレビューは出ず）",
-    "sources": [
-      "https://www.roomie.jp/2025/01/1403572/",
-      "https://getnavi.jp/shopping/1013996/",
-      "https://www.lifehacker.jp/article/amazon-marna-okometogi/"
-    ],
-    "firstSeen": "2026-11-30",
-    "lastChecked": "2026-12-02",
-    "tries": 3
-  },
-  {
     "name": "エレコム DEFT PRO（人差し指トラックボール）",
     "genre": "work",
-    "note": "Lifehacker(2021,2024)の長期愛用記事とりんこスタイル(2年5ヶ月)の個人ブログは見つかったが本文未確認。2018年発売で定番寄り、既存のM575Sと近い。",
+    "note": "Lifehacker(2021,2024)の長期愛用記事とりんこスタイル(2年5ヶ月)の個人ブログは見つかったが本文未確認。2018年発売で定番寄り、既存のM575Sと近い。（12/3再確認: 長期レビューは出ず。HUGE PLUSを採用済みで重複感あり）",
     "sources": [
       "https://www.lifehacker.jp/2021/07/239124lht-elecom-deft-pro/",
       "https://www.lifehacker.jp/article/2411-lht-kensington-slim-blade/",
       "https://rincostyle.blog/desk-gadgets-under-10k/"
     ],
     "firstSeen": "2026-12-02",
-    "lastChecked": "2026-12-02",
-    "tries": 1
+    "lastChecked": "2026-12-03",
+    "tries": 2
   }
 ]

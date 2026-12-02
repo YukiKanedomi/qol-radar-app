@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-03",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11181,6 +11181,31 @@
         "https://ortho100p.com/entry/health22-5",
         "https://www.gizmodo.jp/2025/03/trigger-point-massage-ball.html",
         "https://www.roomie.jp/2024/04/1205191/"
+      ]
+    },
+    {
+      "id": "elecom-huge-plus",
+      "name": "エレコム HUGE PLUS（大玉52mm 人差し指トラックボール）",
+      "genre": "gadget",
+      "trust": 2,
+      "priceTier": 2,
+      "blurb": "8年ぶり刷新の大玉トラックボール。ベアリング支持と静音ボタンで旧HUGE・DEFT PROからの乗り換え向け",
+      "points": [
+        "ミネベアミツミ製ベアリングで玉の動き出しが軽く、ゴミも溜まりにくい",
+        "8ボタンとチルトホイールが静音仕様で、マルチモニター作業が快適",
+        "音が気になれば人工ルビー支持ユニットに交換でき、無線2種と有線の3台接続に対応"
+      ],
+      "tags": [
+        "トラックボール",
+        "作業効率",
+        "買い替え"
+      ],
+      "dateAdded": "2026-12-03",
+      "status": "new",
+      "sources": [
+        "https://www.lifehacker.jp/article/2512-elecom-huge-plus/",
+        "https://www.itmedia.co.jp/pcuser/spv/2511/13/news047.html",
+        "https://game.watch.impress.co.jp/docs/review/rev1/2065749.html"
       ]
     }
   ]
