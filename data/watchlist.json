@@ -1,15 +1,73 @@
 [
-  {
-    "name": "エレコム DEFT PRO（人差し指トラックボール）",
-    "genre": "work",
-    "note": "Lifehacker(2021,2024)の長期愛用記事とりんこスタイル(2年5ヶ月)の個人ブログは見つかったが本文未確認。2018年発売で定番寄り、既存のM575Sと近い。（12/3再確認: 長期レビューは出ず。HUGE PLUSを採用済みで重複感あり）",
-    "sources": [
-      "https://www.lifehacker.jp/2021/07/239124lht-elecom-deft-pro/",
-      "https://www.lifehacker.jp/article/2411-lht-kensington-slim-blade/",
-      "https://rincostyle.blog/desk-gadgets-under-10k/"
-    ],
-    "firstSeen": "2026-12-02",
-    "lastChecked": "2026-12-03",
-    "tries": 2
-  }
+ {
+  "name": "STEADY 蒸気アイウォーマー",
+  "genre": "health",
+  "note": "再確認でも独立した実使用レビューは見つからず（発売紹介のみ）",
+  "sources": [
+   "https://www.appbank.net/2026/01/14/goods-books/2908283.php",
+   "https://shopstaff.jp/new-products/1d869517cc9d"
+  ],
+  "firstSeen": "2026-12-06",
+  "lastChecked": "2026-12-07",
+  "tries": 2
+ },
+ {
+  "name": "パナソニック コリコランループ EW-RA520",
+  "genre": "health",
+  "note": "再確認でもレンタル口コミは割れ(総合3.3)、効果の裏付け弱い。既存コリコランワイド3Dとの差分根拠も不足",
+  "sources": [
+   "https://www.rentio.jp/products/ew-ra520/reviews",
+   "https://www.smartwatchlife.jp/65733/"
+  ],
+  "firstSeen": "2026-12-06",
+  "lastChecked": "2026-12-08",
+  "tries": 2
+ },
+ {
+  "name": "Nuropod（迷走神経刺激ウェアラブル）",
+  "genre": "health",
+  "note": "再確認でも日本語の発売情報・価格なし。海外レビューのみで日常向けでない",
+  "sources": [
+   "https://www.gizmodo.jp/article/stressed-neuropod-says-it-can-fix-that-by-hacking-your-brain/",
+   "https://www.wareable.com/health-tech/nuropod-review"
+  ],
+  "firstSeen": "2026-12-06",
+  "lastChecked": "2026-12-08",
+  "tries": 2
+ },
+ {
+  "name": "CoSTORY 物干しハンガーラック HFRT-1309",
+  "genre": "housework",
+  "note": "Gizmodo/Lifehackerの記事はどちらもBuy PRで、使用も数日。独立レビューが必要",
+  "sources": [
+   "https://www.gizmodo.jp/2025/12/costorypo-hangerrack-review1-1086124976.html",
+   "https://www.lifehacker.jp/article/2511-costorypo-monohoshi-review2-1086124976/"
+  ],
+  "firstSeen": "2026-12-07",
+  "lastChecked": "2026-12-07",
+  "tries": 1
+ },
+ {
+  "name": "machi-ya BY015 折りたたみ物干しハンガーラック",
+  "genre": "housework",
+  "note": "Gizmodo記事のみ（Buy PR・サンプル提供）。CAMPFIRE先行販売で独立レビューなし",
+  "sources": [
+   "https://www.gizmodo.jp/2025/12/machi-ya-by015-review-899121.html"
+  ],
+  "firstSeen": "2026-12-07",
+  "lastChecked": "2026-12-07",
+  "tries": 1
+ },
+ {
+  "name": "整理収納アドバイザーの訪問・オンライン収納相談",
+  "genre": "service",
+  "note": "料金目安の記事は多いが、独立した利用者の体験談が乏しく、特定サービスに絞れていない",
+  "sources": [
+   "https://financial-field.com/living/entry-366851",
+   "https://curama.jp/home-organizer/tokyo/21/"
+  ],
+  "firstSeen": "2026-12-08",
+  "lastChecked": "2026-12-08",
+  "tries": 1
+ }
 ]
