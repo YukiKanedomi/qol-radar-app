@@ -2,14 +2,14 @@
  {
   "name": "STEADY 蒸気アイウォーマー",
   "genre": "health",
-  "note": "再確認でも独立した実使用レビューは見つからず（発売紹介のみ）",
+  "note": "再々確認でも独立した実使用レビューなし（発売紹介のみ）",
   "sources": [
    "https://www.appbank.net/2026/01/14/goods-books/2908283.php",
    "https://shopstaff.jp/new-products/1d869517cc9d"
   ],
   "firstSeen": "2026-12-06",
-  "lastChecked": "2026-12-07",
-  "tries": 2
+  "lastChecked": "2026-12-09",
+  "tries": 3
  },
  {
   "name": "パナソニック コリコランループ EW-RA520",
@@ -38,25 +38,25 @@
  {
   "name": "CoSTORY 物干しハンガーラック HFRT-1309",
   "genre": "housework",
-  "note": "Gizmodo/Lifehackerの記事はどちらもBuy PRで、使用も数日。独立レビューが必要",
+  "note": "再確認でもroomie/Lifehacker/Gizmodoの提供サンプル記事のみ。購入者の声・長期使用なし",
   "sources": [
    "https://www.gizmodo.jp/2025/12/costorypo-hangerrack-review1-1086124976.html",
    "https://www.lifehacker.jp/article/2511-costorypo-monohoshi-review2-1086124976/"
   ],
   "firstSeen": "2026-12-07",
-  "lastChecked": "2026-12-07",
-  "tries": 1
+  "lastChecked": "2026-12-09",
+  "tries": 2
  },
  {
   "name": "machi-ya BY015 折りたたみ物干しハンガーラック",
   "genre": "housework",
-  "note": "Gizmodo記事のみ（Buy PR・サンプル提供）。CAMPFIRE先行販売で独立レビューなし",
+  "note": "再確認でもLifehacker/Gizmodo/roomieの提供記事のみ。CAMPFIRE終了間近で販売状況も不明",
   "sources": [
    "https://www.gizmodo.jp/2025/12/machi-ya-by015-review-899121.html"
   ],
   "firstSeen": "2026-12-07",
-  "lastChecked": "2026-12-07",
-  "tries": 1
+  "lastChecked": "2026-12-09",
+  "tries": 2
  },
  {
   "name": "整理収納アドバイザーの訪問・オンライン収納相談",
@@ -68,6 +68,18 @@
   ],
   "firstSeen": "2026-12-08",
   "lastChecked": "2026-12-08",
+  "tries": 1
+ },
+ {
+  "name": "リヒトラブ キーボードスタンド（デスク収納兼用）",
+  "genre": "work",
+  "note": "BI記事の冒頭のみ確認。型番・使用期間・独立した第2の出典が未確認",
+  "sources": [
+   "https://www.businessinsider.jp/article/2512-lihitlab-keyboard-stand-desk-space/",
+   "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2051347.html"
+  ],
+  "firstSeen": "2026-12-09",
+  "lastChecked": "2026-12-09",
   "tries": 1
  }
 ]
