@@ -1,29 +1,5 @@
 [
  {
-  "name": "STEADY 蒸気アイウォーマー",
-  "genre": "health",
-  "note": "再々確認でも独立した実使用レビューなし（発売紹介のみ）",
-  "sources": [
-   "https://www.appbank.net/2026/01/14/goods-books/2908283.php",
-   "https://shopstaff.jp/new-products/1d869517cc9d"
-  ],
-  "firstSeen": "2026-12-06",
-  "lastChecked": "2026-12-09",
-  "tries": 3
- },
- {
-  "name": "パナソニック コリコランループ EW-RA520",
-  "genre": "health",
-  "note": "再確認でもレンタル口コミは割れ(総合3.3)、効果の裏付け弱い。既存コリコランワイド3Dとの差分根拠も不足",
-  "sources": [
-   "https://www.rentio.jp/products/ew-ra520/reviews",
-   "https://www.smartwatchlife.jp/65733/"
-  ],
-  "firstSeen": "2026-12-06",
-  "lastChecked": "2026-12-08",
-  "tries": 2
- },
- {
   "name": "Nuropod（迷走神経刺激ウェアラブル）",
   "genre": "health",
   "note": "再確認でも日本語の発売情報・価格なし。海外レビューのみで日常向けでない",
@@ -32,54 +8,79 @@
    "https://www.wareable.com/health-tech/nuropod-review"
   ],
   "firstSeen": "2026-12-06",
-  "lastChecked": "2026-12-08",
-  "tries": 2
+  "lastChecked": "2026-12-10",
+  "tries": 3
  },
  {
   "name": "CoSTORY 物干しハンガーラック HFRT-1309",
   "genre": "housework",
-  "note": "再確認でもroomie/Lifehacker/Gizmodoの提供サンプル記事のみ。購入者の声・長期使用なし",
+  "note": "3回目も提供記事(Roomie/Lifehacker)のみ。購入者の声なし",
   "sources": [
    "https://www.gizmodo.jp/2025/12/costorypo-hangerrack-review1-1086124976.html",
    "https://www.lifehacker.jp/article/2511-costorypo-monohoshi-review2-1086124976/"
   ],
   "firstSeen": "2026-12-07",
-  "lastChecked": "2026-12-09",
-  "tries": 2
+  "lastChecked": "2026-12-12",
+  "tries": 3
  },
  {
   "name": "machi-ya BY015 折りたたみ物干しハンガーラック",
   "genre": "housework",
-  "note": "再確認でもLifehacker/Gizmodo/roomieの提供記事のみ。CAMPFIRE終了間近で販売状況も不明",
+  "note": "3回目も提供記事のみ。プロジェクト終了間近で販売状況不明",
   "sources": [
    "https://www.gizmodo.jp/2025/12/machi-ya-by015-review-899121.html"
   ],
   "firstSeen": "2026-12-07",
-  "lastChecked": "2026-12-09",
-  "tries": 2
+  "lastChecked": "2026-12-12",
+  "tries": 3
  },
  {
   "name": "整理収納アドバイザーの訪問・オンライン収納相談",
   "genre": "service",
-  "note": "料金目安の記事は多いが、独立した利用者の体験談が乏しく、特定サービスに絞れていない",
+  "note": "再確認でも利用者本人の体験談なし（提供側の記事・MUJIスタッフ記事のみ）。特定サービスに絞れず",
   "sources": [
    "https://financial-field.com/living/entry-366851",
    "https://curama.jp/home-organizer/tokyo/21/"
   ],
   "firstSeen": "2026-12-08",
-  "lastChecked": "2026-12-08",
-  "tries": 1
+  "lastChecked": "2026-12-11",
+  "tries": 2
  },
  {
   "name": "リヒトラブ キーボードスタンド（デスク収納兼用）",
   "genre": "work",
-  "note": "BI記事の冒頭のみ確認。型番・使用期間・独立した第2の出典が未確認",
+  "note": "3回目も現行品の独立した第2の出典なし（Lifehacker/BIは同文、スタパは旧型A-252）",
   "sources": [
    "https://www.businessinsider.jp/article/2512-lihitlab-keyboard-stand-desk-space/",
-   "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2051347.html"
+   "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2051347.html",
+   "https://www.lifehacker.jp/article/2602_roomie_lihit-lab-keyboard-stand/"
   ],
   "firstSeen": "2026-12-09",
-  "lastChecked": "2026-12-09",
+  "lastChecked": "2026-12-13",
+  "tries": 3
+ },
+ {
+  "name": "Kutoon（子供靴レンタルのサブスク）",
+  "genre": "service",
+  "note": "再確認でも独立した利用者評価は個人ブログ1件のみ",
+  "sources": [
+   "https://voix.jp/biz/news/69383/",
+   "https://ameblo.jp/peppa-0603/"
+  ],
+  "firstSeen": "2026-12-11",
+  "lastChecked": "2026-12-13",
+  "tries": 2
+ },
+ {
+  "name": "machi-ya EXT1（理学療法士開発の姿勢EMS）",
+  "genre": "health",
+  "note": "Lifehackerの発売紹介のみ。独立した使用レビュー・効果の裏付けなし",
+  "sources": [
+   "https://www.lifehacker.jp/article/machi-ya-ext1-start-740674/",
+   "https://www.lifehacker.jp/article/machi-ya-ext1-end-740674/"
+  ],
+  "firstSeen": "2026-12-12",
+  "lastChecked": "2026-12-12",
   "tries": 1
  }
 ]
