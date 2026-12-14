@@ -1,16 +1,5 @@
 [
   {
-    "name": "machi-ya BY015 折りたたみ物干しハンガーラック",
-    "genre": "housework",
-    "note": "3回目も提供記事のみ。プロジェクト終了間近で販売状況不明",
-    "sources": [
-      "https://www.gizmodo.jp/2025/12/machi-ya-by015-review-899121.html"
-    ],
-    "firstSeen": "2026-12-07",
-    "lastChecked": "2026-12-12",
-    "tries": 3
-  },
-  {
     "name": "整理収納アドバイザーの訪問・オンライン収納相談",
     "genre": "service",
     "note": "3回目も個人の体験談は2016年のマイナビ記事など古いもののみ。特定サービスに絞れず",
@@ -38,26 +27,26 @@
   {
     "name": "Kutoon（子供靴レンタルのサブスク）",
     "genre": "service",
-    "note": "再確認でも独立した利用者評価は個人ブログ1件のみ",
+    "note": "3回目も独立した利用者評価は個人ブログ1件のみ",
     "sources": [
       "https://voix.jp/biz/news/69383/",
       "https://ameblo.jp/peppa-0603/"
     ],
     "firstSeen": "2026-12-11",
-    "lastChecked": "2026-12-13",
-    "tries": 2
+    "lastChecked": "2026-12-15",
+    "tries": 3
   },
   {
     "name": "machi-ya EXT1（理学療法士開発の姿勢EMS）",
     "genre": "health",
-    "note": "Lifehackerの発売紹介のみ。独立した使用レビュー・効果の裏付けなし",
+    "note": "2回目も紹介記事のみ。使用レビュー・効果の裏付けなし",
     "sources": [
       "https://www.lifehacker.jp/article/machi-ya-ext1-start-740674/",
       "https://www.lifehacker.jp/article/machi-ya-ext1-end-740674/"
     ],
     "firstSeen": "2026-12-12",
-    "lastChecked": "2026-12-12",
-    "tries": 1
+    "lastChecked": "2026-12-15",
+    "tries": 2
   },
   {
     "name": "iRobot Roomba Plus 575 Combo（小型化ロボット掃除機）",
