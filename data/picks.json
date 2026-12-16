@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-17",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11206,6 +11206,31 @@
         "https://www.lifehacker.jp/article/2512-elecom-huge-plus/",
         "https://www.itmedia.co.jp/pcuser/spv/2511/13/news047.html",
         "https://game.watch.impress.co.jp/docs/review/rev1/2065749.html"
+      ]
+    },
+    {
+      "id": "google-pixel-tag",
+      "name": "Google Pixel Tag（純正スマートタグ）",
+      "genre": "gadget",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "Android向け初の純正紛失防止タグ。UWBで距離と方向まで追えて、電池も交換できる",
+      "points": [
+        "UWB対応のスマホなら「付近を探す」で距離と方向が出て、近くまで来てから迷いにくい",
+        "IP67防水・防塵で、CR2032電池をユーザーが交換でき寿命は最長約1年",
+        "置き忘れ通知・最大10人共有・見知らぬタグの同行アラートに対応（iPhoneでは使えない）"
+      ],
+      "tags": [
+        "紛失防止",
+        "Android",
+        "Find Hub"
+      ],
+      "dateAdded": "2026-12-17",
+      "status": "new",
+      "sources": [
+        "https://www.watch.impress.co.jp/docs/review/minireview/2155334.html",
+        "https://gadget.phileweb.com/?p=137532",
+        "https://engadget.com/2319280/google-pixel-tag-review"
       ]
     }
   ]

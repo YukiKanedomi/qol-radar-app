@@ -1,63 +1,26 @@
 [
   {
-    "name": "整理収納アドバイザーの訪問・オンライン収納相談",
-    "genre": "service",
-    "note": "3回目も個人の体験談は2016年のマイナビ記事など古いもののみ。特定サービスに絞れず",
-    "sources": [
-      "https://financial-field.com/living/entry-366851",
-      "https://curama.jp/home-organizer/tokyo/21/"
-    ],
-    "firstSeen": "2026-12-08",
-    "lastChecked": "2026-12-14",
-    "tries": 3
-  },
-  {
-    "name": "リヒトラブ キーボードスタンド（デスク収納兼用）",
-    "genre": "work",
-    "note": "3回目も現行品の独立した第2の出典なし（Lifehacker/BIは同文、スタパは旧型A-252）",
-    "sources": [
-      "https://www.businessinsider.jp/article/2512-lihitlab-keyboard-stand-desk-space/",
-      "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2051347.html",
-      "https://www.lifehacker.jp/article/2602_roomie_lihit-lab-keyboard-stand/"
-    ],
-    "firstSeen": "2026-12-09",
-    "lastChecked": "2026-12-13",
-    "tries": 3
-  },
-  {
-    "name": "Kutoon（子供靴レンタルのサブスク）",
-    "genre": "service",
-    "note": "3回目も独立した利用者評価は個人ブログ1件のみ",
-    "sources": [
-      "https://voix.jp/biz/news/69383/",
-      "https://ameblo.jp/peppa-0603/"
-    ],
-    "firstSeen": "2026-12-11",
-    "lastChecked": "2026-12-15",
-    "tries": 3
-  },
-  {
     "name": "machi-ya EXT1（理学療法士開発の姿勢EMS）",
     "genre": "health",
-    "note": "2回目も紹介記事のみ。使用レビュー・効果の裏付けなし",
+    "note": "2回目も紹介記事のみ。使用レビュー・効果の裏付けなし（12-17も新情報なし）",
     "sources": [
       "https://www.lifehacker.jp/article/machi-ya-ext1-start-740674/",
       "https://www.lifehacker.jp/article/machi-ya-ext1-end-740674/"
     ],
     "firstSeen": "2026-12-12",
-    "lastChecked": "2026-12-15",
-    "tries": 2
+    "lastChecked": "2026-12-17",
+    "tries": 3
   },
   {
     "name": "iRobot Roomba Plus 575 Combo（小型化ロボット掃除機）",
     "genre": "housework",
-    "note": "出典(BI・家電Watch)が両方とも提供広告記事で欠点の記載なし。独立した使用評価待ち",
+    "note": "2回目も新たな独立レビューなし。長期使用・騒音等の欠点情報も見当たらず（12-17も新情報なし）",
     "sources": [
       "https://www.businessinsider.jp/article/irobot-roomba-2/",
       "https://kaden.watch.impress.co.jp/docs/topic/special/2118614.html"
     ],
     "firstSeen": "2026-12-14",
-    "lastChecked": "2026-12-14",
-    "tries": 1
+    "lastChecked": "2026-12-17",
+    "tries": 3
   }
 ]
