@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-17",
+    "lastUpdated": "2026-12-19",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11231,6 +11231,32 @@
         "https://www.watch.impress.co.jp/docs/review/minireview/2155334.html",
         "https://gadget.phileweb.com/?p=137532",
         "https://engadget.com/2319280/google-pixel-tag-review"
+      ]
+    },
+    {
+      "id": "kanmido-flosspen",
+      "name": "カンミ堂 フロスペン",
+      "genre": "health",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "市販のロールフロスをセットして使うペン型ツール。奥歯の歯間も指を口に入れずに届き、歯周病専門医も手磨き補助として推奨",
+      "points": [
+        "細いヘッドを頬側から差し込むだけで、難しい奥歯の歯間・歯肉溝にフロスが届く",
+        "好みの市販ロールフロスを使え、分解すればリップ大で携帯できる（税込880円）",
+        "日本歯周病学会の専門医が手磨きサポートツールとして推奨"
+      ],
+      "tags": [
+        "オーラルケア",
+        "フロス",
+        "歯周病予防",
+        "専門家推奨"
+      ],
+      "dateAdded": "2026-12-19",
+      "status": "new",
+      "sources": [
+        "https://getnavi.jp/healthcare/933506/",
+        "https://hugkum.sho.jp/469497",
+        "https://www.gizmodo.jp/2025/09/kanmido_flosspen.html"
       ]
     }
   ]

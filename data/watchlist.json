@@ -1,26 +1,11 @@
 [
   {
-    "name": "machi-ya EXT1（理学療法士開発の姿勢EMS）",
+    "name": "Dr. Tung's Smart Floss",
     "genre": "health",
-    "note": "2回目も紹介記事のみ。使用レビュー・効果の裏付けなし（12-17も新情報なし）",
-    "sources": [
-      "https://www.lifehacker.jp/article/machi-ya-ext1-start-740674/",
-      "https://www.lifehacker.jp/article/machi-ya-ext1-end-740674/"
-    ],
-    "firstSeen": "2026-12-12",
-    "lastChecked": "2026-12-17",
-    "tries": 3
-  },
-  {
-    "name": "iRobot Roomba Plus 575 Combo（小型化ロボット掃除機）",
-    "genre": "housework",
-    "note": "2回目も新たな独立レビューなし。長期使用・騒音等の欠点情報も見当たらず（12-17も新情報なし）",
-    "sources": [
-      "https://www.businessinsider.jp/article/irobot-roomba-2/",
-      "https://kaden.watch.impress.co.jp/docs/topic/special/2118614.html"
-    ],
-    "firstSeen": "2026-12-14",
-    "lastChecked": "2026-12-17",
-    "tries": 3
+    "note": "個人ブログ1件と読者コメントの歯科医のみ。歯科医・第三者の独立評価が足りない",
+    "sources": ["https://gori.me/lifestyle/166390"],
+    "firstSeen": "2026-12-19",
+    "lastChecked": "2026-12-19",
+    "tries": 1
   }
 ]
