@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-19",
+    "lastUpdated": "2026-12-21",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11257,6 +11257,32 @@
         "https://getnavi.jp/healthcare/933506/",
         "https://hugkum.sho.jp/469497",
         "https://www.gizmodo.jp/2025/09/kanmido_flosspen.html"
+      ]
+    },
+    {
+      "id": "lec-toreloop-mop",
+      "name": "激落ちくん トレループ（ケース付きハンディモップ）",
+      "genre": "housework",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "ケースに抜き差しするだけでモップのホコリが落ちる。使い捨てシートやモップを手で払う手間が要らない1,000円台のホコリ取り。",
+      "points": [
+        "ケース内のスポンジが出し入れでホコリを落とし、底にたまった分はそのままゴミ箱へ。手がホコリに触れない",
+        "先端が90度に曲がり、本棚の隙間・家電の裏・階段まで届く（伸縮タイプは最長97cm）",
+        "毛足が短く柔らかいので、画面や棚のホコリ取りにも使える。掃除機の出番が減ったとの声"
+      ],
+      "tags": [
+        "ホコリ取り",
+        "ハンディモップ",
+        "時短家事",
+        "1000円台"
+      ],
+      "dateAdded": "2026-12-21",
+      "status": "new",
+      "sources": [
+        "https://www.gizmodo.jp/2025/01/lec_microfiber-mop_review.html",
+        "https://www.businessinsider.jp/post-298196",
+        "https://getnavi.jp/lifestyle/1021568/"
       ]
     }
   ]
