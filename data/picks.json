@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-22",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11283,6 +11283,32 @@
         "https://www.gizmodo.jp/2025/01/lec_microfiber-mop_review.html",
         "https://www.businessinsider.jp/post-298196",
         "https://getnavi.jp/lifestyle/1021568/"
+      ]
+    },
+    {
+      "id": "hellolight-visit-plan",
+      "name": "クロネコ見守りサービス ハローライト訪問プラン（電球型の見守り）",
+      "genre": "service",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "離れて暮らす家族の家の電球を1つ交換するだけの見守り。点灯の動きがないとメールで届き、頼めばヤマトのスタッフが代わりに訪問してくれる",
+      "points": [
+        "通信機能は電球に内蔵で、Wi-Fiも工事も不要。カメラを置かずに済む。家電製品総合アドバイザーの安蔵靖志さんも、マイナビで実家の見守り向けに紹介している",
+        "訪問プランは初期費用0円・月1,738円（税込）。実際に契約した個人ブロガーは、設置後は意識せず使えたと書いている",
+        "分かるのは点灯・消灯だけで、判定は1日1回。急病にすぐ気づく用途には向かない。訪問は依頼制で営業時間内、対象外の地域もある"
+      ],
+      "tags": [
+        "見守り",
+        "離れて暮らす親",
+        "ヤマト運輸",
+        "工事不要"
+      ],
+      "dateAdded": "2026-12-22",
+      "status": "new",
+      "sources": [
+        "https://nekosapo-order2.kuronekoyamato.co.jp/mimamori.html",
+        "https://news.mynavi.jp/article/solvekaden-8/",
+        "https://remote-otona-oyako.com/kuroneko-mimamori/"
       ]
     }
   ]

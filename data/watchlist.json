@@ -1,14 +1,15 @@
 [
   {
-    "name": "Dr. Tung's Smart Floss",
-    "genre": "health",
-    "note": "再確認: docomo ichioshi・Business Insider(未検証と明記)が増えたが、日本の歯科医等の独立評価はまだ無い。価格3個4,258円（12/21再確認: 海外レビューと個人ブログのみ、日本の歯科医評価なし）",
+    "name": "リネットジャパン 宅配パソコン回収",
+    "genre": "service",
+    "note": "実使用の個人ブログと公式（認定第24号、PC入り1箱無料・データ消去3,498円/台）はあるが、整理収納アドバイザー等の専門家の推奨が未確認",
     "sources": [
-      "https://gori.me/lifestyle/166390",
-      "https://ichioshi.smt.docomo.ne.jp/articles/common/479049"
+      "https://www.renet.jp/",
+      "https://bottilife-blog.com/pc-disposal/",
+      "https://yoriyoi.net/pc-recycle-renet-jp/"
     ],
-    "firstSeen": "2026-12-19",
-    "lastChecked": "2026-12-21",
-    "tries": 3
+    "firstSeen": "2026-12-22",
+    "lastChecked": "2026-12-22",
+    "tries": 1
   }
 ]
