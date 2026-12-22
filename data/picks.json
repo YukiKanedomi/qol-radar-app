@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-23",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11309,6 +11309,59 @@
         "https://nekosapo-order2.kuronekoyamato.co.jp/mimamori.html",
         "https://news.mynavi.jp/article/solvekaden-8/",
         "https://remote-otona-oyako.com/kuroneko-mimamori/"
+      ]
+    },
+    {
+      "id": "roba-split-trackball-keyboard",
+      "name": "roBa（トラックボール付き無線分割キーボード）",
+      "genre": "work",
+      "trust": 2,
+      "priceTier": 3,
+      "blurb": "マウスに手を伸ばさず打てる、左右分割の小さな無線キーボード。1年ほど仕事で使った人の評価が複数ある。自作キット中心で手に入れにくい",
+      "points": [
+        "34mmトラックボール内蔵の42キー。1年以上実務で使った人は、分割して肩がこりにくくなり、電池は数週間持つと書いている",
+        "慣れるまで時間がかかる。普通の配列のノートPCと両立できず、約1か月で手放した人もいる",
+        "設計者のキット（18,000円〜・はんだ付けと別売部品が必要）は2026-12-23時点で在庫なし。パーツ込みで5〜6万円くらいという声も"
+      ],
+      "tags": [
+        "分割キーボード",
+        "トラックボール",
+        "自作キーボード",
+        "長期レビュー"
+      ],
+      "dateAdded": "2026-12-23",
+      "status": "new",
+      "sources": [
+        "https://zenn.dev/gatechnologies/articles/17168654a37d43",
+        "https://pc.watch.impress.co.jp/docs/column/kaimono/2160455.html",
+        "https://fadotech.com/roba-split-keyboard/",
+        "https://booth.pm/ja/items/6010869"
+      ]
+    },
+    {
+      "id": "renet-japan-pc-pickup",
+      "name": "リネットジャパン 宅配パソコン回収",
+      "genre": "service",
+      "trust": 3,
+      "priceTier": 1,
+      "blurb": "使わないパソコンを段ボールに詰めて宅配で手放せる。パソコン本体を含めば1箱の回収が0円で、小型家電も一緒に入れられる",
+      "points": [
+        "小型家電リサイクル法の国の認定事業者。佐川急便が自宅へ回収に来るので、重い物を運ばずに済む",
+        "パソコン本体を含む回収は1回につき1箱が無料（3辺合計140cm・20kg以内）。データは自分で消すか、有料の消去サービス（3,498円/台）を頼む",
+        "整理収納アドバイザー1級の石戸明子さんが、実際に依頼したうえですすめている"
+      ],
+      "tags": [
+        "パソコン処分",
+        "片づけ",
+        "宅配回収",
+        "データ消去"
+      ],
+      "dateAdded": "2026-12-23",
+      "status": "new",
+      "sources": [
+        "https://www.renet.jp/flow/",
+        "https://tidyhome-akiko.com/how-to-dispose-of-your-computer/",
+        "https://bottilife-blog.com/pc-disposal/"
       ]
     }
   ]
