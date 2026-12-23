@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "name": "エレコム 電動エアダスター 超コンパクト AD-ALB03BK",
+    "genre": "gadget",
+    "note": "実使用と言える独立レビューが弱い（1件は本人撮影なし）。公式ページは403で仕様未確認",
+    "sources": [
+      "https://mono-repo.hatenablog.jp/entry/2026/10/03/143358",
+      "https://www.lifehacker.jp/article/amazon-timesale-2026-0905-1/"
+    ],
+    "firstSeen": "2026-12-24",
+    "lastChecked": "2026-12-24",
+    "tries": 1
+  },
+  {
+    "name": "eSTK.me（eSIM非対応端末で使う物理eSIMカード）",
+    "genre": "gadget",
+    "note": "実使用は1件（短い言及）のみ。対応端末・回線の条件を確かめるレビューが必要",
+    "sources": [
+      "https://www.ohkawa.link/2026/12/1202612.html",
+      "https://king.mineo.jp/reports/342490"
+    ],
+    "firstSeen": "2026-12-24",
+    "lastChecked": "2026-12-24",
+    "tries": 1
+  }
+]

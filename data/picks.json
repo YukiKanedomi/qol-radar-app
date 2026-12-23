@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-23",
+    "lastUpdated": "2026-12-24",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11362,6 +11362,32 @@
         "https://www.renet.jp/flow/",
         "https://tidyhome-akiko.com/how-to-dispose-of-your-computer/",
         "https://bottilife-blog.com/pc-disposal/"
+      ]
+    },
+    {
+      "id": "mag-wifi-ntp-clock",
+      "name": "MAG 無線LAN時計（Wi-Fiで時刻合わせ・W818 / T801 など）",
+      "genre": "gadget",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "電波が届かず時刻がずれる部屋の電波時計を、Wi-Fiで合わせる時計に買い替える。掛け時計もデジタルもある",
+      "points": [
+        "家のWi-FiからNTPで時刻を取るので、電波時計が受信できない奥の部屋や廊下でも合う。実際に使った人が前の電波時計と比べて評価している",
+        "価格は数千円台。アナログの掛け時計（W818は連続秒針）からデジタル（T801）まで選べる",
+        "注意: Wi-Fi設定が必要で、T801は2.4GHzのみ・WPA3非対応。参照先のサーバーは固定で、電池持ちは機種で違う"
+      ],
+      "tags": [
+        "時計",
+        "Wi-Fi",
+        "電波時計から買い替え",
+        "ノア精密"
+      ],
+      "dateAdded": "2026-12-24",
+      "status": "new",
+      "sources": [
+        "https://pc.watch.impress.co.jp/docs/topic/review/2055918.html",
+        "https://hitoxu.com/050013",
+        "https://simfree-life.info/dailynecessities/mag-wifi-clock-w819-review.html"
       ]
     }
   ]
