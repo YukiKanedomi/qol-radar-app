@@ -8,19 +8,32 @@
       "https://www.lifehacker.jp/article/amazon-timesale-2026-0905-1/"
     ],
     "firstSeen": "2026-12-24",
-    "lastChecked": "2026-12-24",
-    "tries": 1
+    "lastChecked": "2026-12-25",
+    "tries": 2
   },
   {
     "name": "eSTK.me（eSIM非対応端末で使う物理eSIMカード）",
     "genre": "gadget",
-    "note": "実使用は1件（短い言及）のみ。対応端末・回線の条件を確かめるレビューが必要",
+    "note": "詳しい実使用は1件（mineo王国）と短い言及1件。回線規約の扱いに異なる説があり、現行価格も未確認",
     "sources": [
       "https://www.ohkawa.link/2026/12/1202612.html",
-      "https://king.mineo.jp/reports/342490"
+      "https://king.mineo.jp/reports/342490",
+      "https://king.mineo.jp/reports/317250"
     ],
     "firstSeen": "2026-12-24",
-    "lastChecked": "2026-12-24",
+    "lastChecked": "2026-12-25",
+    "tries": 2
+  },
+  {
+    "name": "TABETE（余りそうな食品を予約して店で買うアプリ）",
+    "genre": "service",
+    "note": "具体的な実使用は2024年の1件のみ。最近の独立した利用レポが必要",
+    "sources": [
+      "https://www.lifehacker.jp/article/2412-korekai-tabete/",
+      "https://k-tai.watch.impress.co.jp/docs/column/teppan/2108808.html"
+    ],
+    "firstSeen": "2026-12-25",
+    "lastChecked": "2026-12-25",
     "tries": 1
   }
 ]

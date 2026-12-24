@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-25",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11388,6 +11388,60 @@
         "https://pc.watch.impress.co.jp/docs/topic/review/2055918.html",
         "https://hitoxu.com/050013",
         "https://simfree-life.info/dailynecessities/mag-wifi-clock-w819-review.html"
+      ]
+    },
+    {
+      "id": "too-good-to-go-japan",
+      "name": "Too Good To Go（食品ロス削減の「サプライズバッグ」アプリ）",
+      "genre": "service",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "店で余りそうなパンや惣菜を、中身おまかせの袋で半額以下を目安に買えるアプリ。2026年1月に日本で始まり、首都圏から広がっている",
+      "points": [
+        "アプリで予約と支払いを済ませ、指定の時間に店で受け取る。記者の体験では菓子パン4個（1,200円相当）が600円、海鮮丼が700円",
+        "中身は受け取るまで分からないサプライズ形式。受け取り時間に店へ行く必要があり、予約後に店の都合で取り消されることもある",
+        "2026年6月から東京・神奈川・埼玉・千葉に本格展開（10月の記事時点）。使いたい地域に店があるかを先に確かめる"
+      ],
+      "tags": [
+        "食品ロス",
+        "テイクアウト",
+        "アプリ",
+        "首都圏"
+      ],
+      "dateAdded": "2026-12-25",
+      "status": "new",
+      "sources": [
+        "https://www.walkerplus.com/article/1451437/",
+        "https://circulareconomy.tokyo/column/6738",
+        "https://kireinotes.com/110579-2/",
+        "https://xtrend.nikkei.com/atcl/contents/forcast/00004/00261/"
+      ]
+    },
+    {
+      "id": "jmty-spot-dropoff",
+      "name": "ジモティースポット（不要品を持ち込んで無料で引き取り）",
+      "genre": "service",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "まだ使える不要品を、店に持ち込むだけで無料で引き取ってもらえる。出品や相手とのやり取りが要らない。自治体と組んだ拠点もある",
+      "points": [
+        "横浜の店は予約不要・点数制限なしで、受付は約5分。本や服、古い家電を持ち込んだ人が、手軽に手放せたと書いている",
+        "壊れた物、汚れや臭いのある物は不可。大型の家電や寝具なども断られる。横浜の公式は身分証の持参を求めている（条件は店ごとに確認）",
+        "公式の一覧には19都道府県の約55店舗（2026-12-25確認）。無償の引き取りなので、お金にしたい物には向かない"
+      ],
+      "tags": [
+        "片づけ",
+        "不要品処分",
+        "リユース",
+        "持ち込み"
+      ],
+      "dateAdded": "2026-12-25",
+      "status": "new",
+      "sources": [
+        "https://jmty.co.jp/jmtyspot/",
+        "https://jmty.jp/about/jmtyspot_yokohama",
+        "https://ameblo.jp/caramel-marin/entry-12971830620.html",
+        "https://note.com/like_newt2390/n/n09aa66e51b1d"
       ]
     }
   ]
