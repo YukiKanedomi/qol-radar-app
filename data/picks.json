@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-26",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11442,6 +11442,32 @@
         "https://jmty.jp/about/jmtyspot_yokohama",
         "https://ameblo.jp/caramel-marin/entry-12971830620.html",
         "https://note.com/like_newt2390/n/n09aa66e51b1d"
+      ]
+    },
+    {
+      "id": "mediproduct-eye-shampoo-pro",
+      "name": "アイシャンプー プロ（メディプロダクト まつ毛・まぶた用洗浄料）",
+      "genre": "health",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "まつ毛の生え際の脂や汚れを落とす目元専用の洗浄料。眼科で勧められて1年以上使う人のレビューや、眼科専門医を名乗る筆者のブログ紹介がある",
+      "points": [
+        "目にしみにくいという使用者の声。まつ毛の生え際を専用に洗える",
+        "眼科で勧められて1年以上使う人は、すっきりしてコンタクトの曇りが気にならなくなったと記録（個人の感想）",
+        "200mLで参考価格3,520円。目の症状が続くときは受診を"
+      ],
+      "tags": [
+        "アイケア",
+        "まつ毛洗浄",
+        "目元ケア",
+        "専門家推奨"
+      ],
+      "dateAdded": "2026-12-26",
+      "status": "new",
+      "sources": [
+        "https://ameblo.jp/imacoco88/entry-12915875153.html",
+        "https://chibapon.com/eye-shampoo/",
+        "https://www.ci-medical.com/dental/catalog_item/801118131"
       ]
     }
   ]

@@ -2,38 +2,54 @@
   {
     "name": "エレコム 電動エアダスター 超コンパクト AD-ALB03BK",
     "genre": "gadget",
-    "note": "実使用と言える独立レビューが弱い（1件は本人撮影なし）。公式ページは403で仕様未確認",
+    "note": "型番が一致する実使用は短い投稿1件のみ（期間の記載なし）。公式の仕様も未確認",
     "sources": [
       "https://mono-repo.hatenablog.jp/entry/2026/10/03/143358",
-      "https://www.lifehacker.jp/article/amazon-timesale-2026-0905-1/"
+      "https://www.lifehacker.jp/article/amazon-timesale-2026-0905-1/",
+      "https://www.lemon8-app.com/@tani_kurashi/7580563095379100171?region=jp"
     ],
     "firstSeen": "2026-12-24",
-    "lastChecked": "2026-12-25",
-    "tries": 2
+    "lastChecked": "2026-12-26",
+    "tries": 3
   },
   {
     "name": "eSTK.me（eSIM非対応端末で使う物理eSIMカード）",
     "genre": "gadget",
-    "note": "詳しい実使用は1件（mineo王国）と短い言及1件。回線規約の扱いに異なる説があり、現行価格も未確認",
+    "note": "実使用は複数そろったが型番がばらばら。回線事業者の規約上の扱いと現行価格が未確認",
     "sources": [
       "https://www.ohkawa.link/2026/12/1202612.html",
       "https://king.mineo.jp/reports/342490",
-      "https://king.mineo.jp/reports/317250"
+      "https://king.mineo.jp/reports/317250",
+      "https://ogatomo.net/blog/2026/05/31/estkme/",
+      "https://yamanekovillage.com/articles/estkme/"
     ],
     "firstSeen": "2026-12-24",
-    "lastChecked": "2026-12-25",
-    "tries": 2
+    "lastChecked": "2026-12-26",
+    "tries": 3
   },
   {
     "name": "TABETE（余りそうな食品を予約して店で買うアプリ）",
     "genre": "service",
-    "note": "具体的な実使用は2024年の1件のみ。最近の独立した利用レポが必要",
+    "note": "2025年以降の実利用は1件（2025/12、利用日の記載なし）。期間のある独立した利用レポが必要",
     "sources": [
       "https://www.lifehacker.jp/article/2412-korekai-tabete/",
-      "https://k-tai.watch.impress.co.jp/docs/column/teppan/2108808.html"
+      "https://k-tai.watch.impress.co.jp/docs/column/teppan/2108808.html",
+      "https://note.com/puririn_flute/n/n0a09f16dd5aa"
     ],
     "firstSeen": "2026-12-25",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
+    "tries": 2
+  },
+  {
+    "name": "キリン エレキソルト（減塩を助ける電気味覚のスプーン・カップ）",
+    "genre": "health",
+    "note": "読めた体験は試食イベントのみ。自宅で続けて使った独立レビューと現行価格が必要",
+    "sources": [
+      "https://www.gizmodo.jp/article/electricsalt_kirin/",
+      "https://boshieiyou.org/electricsalt/"
+    ],
+    "firstSeen": "2026-12-26",
+    "lastChecked": "2026-12-26",
     "tries": 1
   }
 ]
