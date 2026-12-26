@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2026-12-27",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11468,6 +11468,32 @@
         "https://ameblo.jp/imacoco88/entry-12915875153.html",
         "https://chibapon.com/eye-shampoo/",
         "https://www.ci-medical.com/dental/catalog_item/801118131"
+      ]
+    },
+    {
+      "id": "google-fitbit-edge",
+      "name": "Google Fitbit Edge（スマートバンド）",
+      "genre": "health",
+      "trust": 3,
+      "priceTier": 2,
+      "blurb": "画面なしのFitbit Airに「時刻と通知が見える画面」を足した17.7gのバンド。睡眠・回復度の記録を毎日続けたい人向け",
+      "points": [
+        "本体約17.7gで就寝中も気になりにくく、睡眠・心拍・HRV・エナジースコア（回復度）を自動記録。複数のレビュアーが「体感と記録がおおむね合う」と評価",
+        "1.34インチAMOLEDで時刻・Gmail通知の冒頭・タイマーが手首で見られる。GPSも内蔵で、軌跡・ラップ計測は実用的な精度との検証",
+        "知っておきたい点: 公式は電池7日だが、常時表示オン・通知ありの実測は約2日との報告もある（別のレビューでは1週間超）。Suica非対応、AIコーチなどの詳細分析は月1,580円のGoogle Health Premium（購入で3か月無料）"
+      ],
+      "tags": [
+        "睡眠トラッカー",
+        "ウェアラブル",
+        "健康管理",
+        "2026年新製品"
+      ],
+      "dateAdded": "2026-12-27",
+      "status": "new",
+      "sources": [
+        "https://kakakumag.com/pc-smartphone/?id=22601",
+        "https://www.smartwatchlife.jp/84352/",
+        "https://www.droid-life.com/2026/10/26/fitbit-edge-review-the-fitness-tracker-you-actually-want/"
       ]
     }
   ]

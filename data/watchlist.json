@@ -9,27 +9,53 @@
       "https://note.com/puririn_flute/n/n0a09f16dd5aa"
     ],
     "firstSeen": "2026-12-25",
-    "lastChecked": "2026-12-27",
-    "tries": 3
+    "lastChecked": "2026-12-26",
+    "tries": 2
   },
   {
     "name": "キリン エレキソルト（減塩を助ける電気味覚のスプーン・カップ）",
     "genre": "health",
-    "note": "体験は試食イベント・メディア記事と購入者レビュー（効果なしの声も）まで。自宅で続けた独立レビューと現行価格が必要",
+    "note": "読めた体験は試食イベント・レンタル口コミのみ（約19,800円）。自宅で続けて使った独立レビューが必要",
     "sources": [
       "https://www.gizmodo.jp/article/electricsalt_kirin/",
       "https://boshieiyou.org/electricsalt/"
     ],
     "firstSeen": "2026-12-26",
     "lastChecked": "2026-12-27",
-    "tries": 3
+    "tries": 2
   },
   {
-    "name": "Sleep Flow NEO（あご下に貼るいびき対策グッズ）",
+    "name": "La Luna イヤーヒーター（リベルタ・耳を温める遮音ヒーター）",
     "genre": "health",
-    "note": "CAMPFIRE段階で独立した実使用レビューが無い。発売後の第三者レビューが必要",
+    "note": "発売2026-01-28・9,900円。読めたのはプレス・ニュース記事のみで、実使用レビューと効果の根拠が未確認",
     "sources": [
-      "https://www.smartwatchlife.jp/84805/"
+      "https://www.smartwatchlife.jp/63069/",
+      "https://www.gajeru.jp/articles/makuake-laluna-earheater/?locale=ja",
+      "https://straightpress.jp/20260206/1526714"
+    ],
+    "firstSeen": "2026-12-27",
+    "lastChecked": "2026-12-27",
+    "tries": 1
+  },
+  {
+    "name": "MIZUNO SLEEP 深呼吸まくら O2",
+    "genre": "health",
+    "note": "16,500円。メーカー取材記事とMakuakeページのみで、個人の実使用レビューが必要",
+    "sources": [
+      "https://www.walkerplus.com/article/1341583/",
+      "https://www.makuake.com/project/mizuno_sleep5/"
+    ],
+    "firstSeen": "2026-12-27",
+    "lastChecked": "2026-12-27",
+    "tries": 1
+  },
+  {
+    "name": "Withings Lingo（市販の血糖バイオセンサー）",
+    "genre": "health",
+    "note": "日本ストアに14,800円の掲載があるが、Withings公式サポートは米国のみと記載し食い違う。日本での扱い・日本語の実使用レビューが必要",
+    "sources": [
+      "https://www.withings.com/ja-jp/products/lingo",
+      "https://techradar.com/health-fitness/i-tried-abbotts-new-cgm-lingo-for-two-weeks-and-heres-what-i-learned"
     ],
     "firstSeen": "2026-12-27",
     "lastChecked": "2026-12-27",
