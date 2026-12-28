@@ -41,38 +41,51 @@
   {
     "name": "MIZUNO SLEEP 深呼吸まくら O2",
     "genre": "health",
-    "note": "16,500円。メーカー取材記事とMakuakeページのみで、個人の実使用レビューが必要",
+    "note": "16,500円。再検索でも楽天の購入者レビュー5件（4.4）とメーカー取材・Makuake・ITmediaの販促記事のみ。個人の長期実使用レビューが必要",
     "sources": [
       "https://www.walkerplus.com/article/1341583/",
       "https://www.makuake.com/project/mizuno_sleep5/"
     ],
     "firstSeen": "2026-12-27",
-    "lastChecked": "2026-12-27",
-    "tries": 1
+    "lastChecked": "2026-12-29",
+    "tries": 2
   },
   {
     "name": "Withings Lingo（市販の血糖バイオセンサー）",
     "genre": "health",
-    "note": "日本ストアに14,800円の掲載があるが、Withings公式サポートは米国のみと記載し食い違う。日本での扱い・日本語の実使用レビューが必要",
+    "note": "日本ストアに14,800円の掲載があるが、Withings公式サポートは米国のみと記載し食い違う。再検索でも日本での発売状況・日本語の実使用レビューは出ず",
     "sources": [
       "https://www.withings.com/ja-jp/products/lingo",
       "https://techradar.com/health-fitness/i-tried-abbotts-new-cgm-lingo-for-two-weeks-and-heres-what-i-learned"
     ],
     "firstSeen": "2026-12-27",
-    "lastChecked": "2026-12-27",
-    "tries": 1
+    "lastChecked": "2026-12-29",
+    "tries": 2
   },
   {
     "name": "東芝 ZABOON TW-84GS4L（コンパクトなドラム式洗濯乾燥機）",
     "genre": "housework",
-    "note": "家電Watchの買い替え記事と価格.com口コミ4件（平均4.14だが1件は低評価）。乾燥はヒーター式。独立した長期レビューがもう1本必要",
+    "note": "価格.com口コミ4件（1件は低評価）と家電Watchの記事のみ。再検索でもGS4Lの半年以上の独立レビューは出ず（後継GS5Lの口コミのみ）。乾燥はヒーター式",
     "sources": [
       "https://www.watch.impress.co.jp/docs/series/itsmo/2079940.html",
       "https://review.kakaku.com/review/J0000045835/",
       "https://onihikaku.com/sentaku/wp/tw-84gs5_tw-84gs4/"
     ],
     "firstSeen": "2026-12-28",
-    "lastChecked": "2026-12-28",
+    "lastChecked": "2026-12-29",
+    "tries": 2
+  },
+  {
+    "name": "くらしのマーケット（整理収納アドバイザーの訪問片付け）",
+    "genre": "service",
+    "note": "料金（1時間4,800〜5,500円）と事業者ページの口コミのみ。サービス名が分かる第三者の体験ブログ・記事がまだ見つからない",
+    "sources": [
+      "https://curama.jp/home-organizer/",
+      "https://financial-field.com/living/entry-366851",
+      "https://curama.jp/magazine/3005/"
+    ],
+    "firstSeen": "2026-12-29",
+    "lastChecked": "2026-12-29",
     "tries": 1
   }
 ]

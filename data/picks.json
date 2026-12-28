@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-28",
+    "lastUpdated": "2026-12-29",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11521,6 +11521,34 @@
         "https://mokara.blog/review-dishwasher-thanko-rakua/",
         "https://kaden.watch.impress.co.jp/docs/news/2149642.html",
         "https://review.kakaku.com/review/K0001689868/"
+      ]
+    },
+    {
+      "id": "fastdoctor-night-house-call",
+      "name": "ファストドクター（夜間・休日の往診とオンライン診療）",
+      "genre": "service",
+      "trust": 2,
+      "priceTier": 2,
+      "blurb": "夜間や休日に急な発熱があっても、アプリから医師を自宅へ呼べる。子どもの高熱で救急外来へ連れ出す負担を減らせる",
+      "points": [
+        "アプリや電話から依頼すると医師が自宅に来て診察し、インフル・コロナの迅速検査や数日分の薬もその場で受け取れる。子どもの高熱で夜間の移動がつらい家庭の実体験で、薬の受け取りまで自宅で済んだと評価されている",
+        "子どもは中学3年生まで診療費が自治体の助成で無料〜数百円になる地域が多く、実際の支払いが約1,000円〜3,000円だった例がある。一方で大人は目安で1.2万〜1.7万円（システム利用料4,000円＋交通費等）と高めで、公式の料金表で事前に確認できる",
+        "弱点は到着時刻。依頼から約2時間15分で来た例も、約6時間20分かかった例もあり、混雑時は受付が止まることもある。命にかかわる緊急は救急車、という使い分けが前提の「在宅で待てる時の選択肢」"
+      ],
+      "tags": [
+        "往診",
+        "夜間",
+        "子育て",
+        "オンライン診療",
+        "急な発熱"
+      ],
+      "dateAdded": "2026-12-29",
+      "status": "new",
+      "sources": [
+        "https://sappi-blog.jp/fast-doctor-review/",
+        "https://24thewat.com/fastdoctor/",
+        "https://fastdoctor.jp/fee/",
+        "https://hugkum.sho.jp/463586"
       ]
     }
   ]
