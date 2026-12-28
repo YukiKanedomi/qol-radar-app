@@ -2,40 +2,41 @@
   {
     "name": "TABETE（余りそうな食品を予約して店で買うアプリ）",
     "genre": "service",
-    "note": "2025年以降の実利用は1件（2025/12、利用日の記載なし）。期間のある独立した利用レポが必要",
+    "note": "2025年以降の実利用は1件（2025/12、利用日の記載なし）。再検索でも半年・継続の独立した利用レポは見つからず。期間のある利用レポが必要",
     "sources": [
       "https://www.lifehacker.jp/article/2412-korekai-tabete/",
       "https://k-tai.watch.impress.co.jp/docs/column/teppan/2108808.html",
       "https://note.com/puririn_flute/n/n0a09f16dd5aa"
     ],
     "firstSeen": "2026-12-25",
-    "lastChecked": "2026-12-26",
-    "tries": 2
+    "lastChecked": "2026-12-28",
+    "tries": 3
   },
   {
     "name": "キリン エレキソルト（減塩を助ける電気味覚のスプーン・カップ）",
     "genre": "health",
-    "note": "読めた体験は試食イベント・レンタル口コミのみ（約19,800円）。自宅で続けて使った独立レビューが必要",
+    "note": "新型（2025-09発売）の短期体験記事（ITmedia・DIME）のみ。自宅で続けて使った独立レビューは再検索でも見つからず",
     "sources": [
       "https://www.gizmodo.jp/article/electricsalt_kirin/",
-      "https://boshieiyou.org/electricsalt/"
+      "https://boshieiyou.org/electricsalt/",
+      "https://www.itmedia.co.jp/news/articles/2509/10/news065.html"
     ],
     "firstSeen": "2026-12-26",
-    "lastChecked": "2026-12-27",
-    "tries": 2
+    "lastChecked": "2026-12-28",
+    "tries": 3
   },
   {
     "name": "La Luna イヤーヒーター（リベルタ・耳を温める遮音ヒーター）",
     "genre": "health",
-    "note": "発売2026-01-28・9,900円。読めたのはプレス・ニュース記事のみで、実使用レビューと効果の根拠が未確認",
+    "note": "発売2026-01-28・9,900円。再検索でも実使用レビューは見つからず、プレス・ニュース記事のみ。効果の根拠も未確認",
     "sources": [
       "https://www.smartwatchlife.jp/63069/",
       "https://www.gajeru.jp/articles/makuake-laluna-earheater/?locale=ja",
       "https://straightpress.jp/20260206/1526714"
     ],
     "firstSeen": "2026-12-27",
-    "lastChecked": "2026-12-27",
-    "tries": 1
+    "lastChecked": "2026-12-28",
+    "tries": 2
   },
   {
     "name": "MIZUNO SLEEP 深呼吸まくら O2",
@@ -59,6 +60,19 @@
     ],
     "firstSeen": "2026-12-27",
     "lastChecked": "2026-12-27",
+    "tries": 1
+  },
+  {
+    "name": "東芝 ZABOON TW-84GS4L（コンパクトなドラム式洗濯乾燥機）",
+    "genre": "housework",
+    "note": "家電Watchの買い替え記事と価格.com口コミ4件（平均4.14だが1件は低評価）。乾燥はヒーター式。独立した長期レビューがもう1本必要",
+    "sources": [
+      "https://www.watch.impress.co.jp/docs/series/itsmo/2079940.html",
+      "https://review.kakaku.com/review/J0000045835/",
+      "https://onihikaku.com/sentaku/wp/tw-84gs5_tw-84gs4/"
+    ],
+    "firstSeen": "2026-12-28",
+    "lastChecked": "2026-12-28",
     "tries": 1
   }
 ]

@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-28",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11494,6 +11494,33 @@
         "https://kakakumag.com/pc-smartphone/?id=22601",
         "https://www.smartwatchlife.jp/84352/",
         "https://www.droid-life.com/2026/10/26/fitbit-edge-review-the-fitness-tracker-you-actually-want/"
+      ]
+    },
+    {
+      "id": "thanko-rakua-tank-dishwasher",
+      "name": "サンコー ラクア（工事不要・タンク式の卓上食洗機）",
+      "genre": "housework",
+      "trust": 2,
+      "priceTier": 2,
+      "blurb": "水道工事なしで上のタンクに水を注ぐだけ。賃貸でも置ける、上下ノズル洗浄の卓上食洗機",
+      "points": [
+        "本体上部の給水口から水を入れるタンク式で工事不要（分岐水栓があればホース給水も可）。故障した前の食洗機から買い替えた人が「一人暮らしなら現状ベスト」と評価",
+        "庫内の上下にノズルがあり、大きな鍋やボウルでも水流がさえぎられにくい。上トレーに小物を分けて入れられる",
+        "夜に洗って乾かしておけば朝の片付けが楽に。弱点は、約30回に1回ほど油汚れが残ることと、乾燥が食器乾燥機より控えめな点"
+      ],
+      "tags": [
+        "食洗機",
+        "賃貸",
+        "時短家電",
+        "キッチン"
+      ],
+      "dateAdded": "2026-12-28",
+      "status": "new",
+      "sources": [
+        "https://iizo.blog/thanko_rakua/",
+        "https://mokara.blog/review-dishwasher-thanko-rakua/",
+        "https://kaden.watch.impress.co.jp/docs/news/2149642.html",
+        "https://review.kakaku.com/review/K0001689868/"
       ]
     }
   ]
