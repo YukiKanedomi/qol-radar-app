@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11549,6 +11549,33 @@
         "https://24thewat.com/fastdoctor/",
         "https://fastdoctor.jp/fee/",
         "https://hugkum.sho.jp/463586"
+      ]
+    },
+    {
+      "id": "logicool-mx-vertical-ergonomic-mouse",
+      "name": "ロジクール MX Vertical（縦型エルゴノミクスマウス）",
+      "genre": "work",
+      "trust": 2,
+      "priceTier": 2,
+      "blurb": "握手のような角度で持つ縦型マウス。手首の痛みをきっかけに2年半使い続けた人が「再発していない」と書く、長く使った実感のある一台",
+      "points": [
+        "約57度の傾斜で手首をひねらずに持てる。仕事量が増えて手首が痛くなり購入した筆者は、サポーター併用で約1か月で痛みが消え、約2年半たってもサポーターなしで再発していないと報告している（個人の体験）。ロジクールは通常のマウスより筋活動が10%減ると説明している",
+        "本体135g、USB Type-C充電、側面は滑りにくいラバー調。ボタン割り当てやDPI（400〜4,000）切り替え、複数PC間でカーソルを動かすFLOWにも対応し、仕事のメインマウスにできる機能は揃っている",
+        "弱点は価格と慣れ。実売は1万円強で、親指ボタンが固く誤クリックしやすい、フリースクロールと横スクロールがない、と発売時のレビューにある。価格.comの評価は平均2.89/5（13件）と割れ、長期の好意的な声がある一方で合わない人もいる。筆者も数か月後にリストレストを買い足している"
+      ],
+      "tags": [
+        "縦型マウス",
+        "手首",
+        "エルゴノミクス",
+        "長期使用",
+        "在宅ワーク"
+      ],
+      "dateAdded": "2026-12-30",
+      "status": "new",
+      "sources": [
+        "https://forbesjapan.com/articles/detail/69145",
+        "https://www.gizmodo.jp/article/logicool_mx_vertical_hands_on/",
+        "https://review.kakaku.com/review/K0001083792/"
       ]
     }
   ]

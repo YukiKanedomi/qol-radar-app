@@ -1,42 +1,16 @@
 [
   {
-    "name": "TABETE（余りそうな食品を予約して店で買うアプリ）",
-    "genre": "service",
-    "note": "2025年以降の実利用は1件（2025/12、利用日の記載なし）。再検索でも半年・継続の独立した利用レポは見つからず。期間のある利用レポが必要",
-    "sources": [
-      "https://www.lifehacker.jp/article/2412-korekai-tabete/",
-      "https://k-tai.watch.impress.co.jp/docs/column/teppan/2108808.html",
-      "https://note.com/puririn_flute/n/n0a09f16dd5aa"
-    ],
-    "firstSeen": "2026-12-25",
-    "lastChecked": "2026-12-28",
-    "tries": 3
-  },
-  {
-    "name": "キリン エレキソルト（減塩を助ける電気味覚のスプーン・カップ）",
-    "genre": "health",
-    "note": "新型（2025-09発売）の短期体験記事（ITmedia・DIME）のみ。自宅で続けて使った独立レビューは再検索でも見つからず",
-    "sources": [
-      "https://www.gizmodo.jp/article/electricsalt_kirin/",
-      "https://boshieiyou.org/electricsalt/",
-      "https://www.itmedia.co.jp/news/articles/2509/10/news065.html"
-    ],
-    "firstSeen": "2026-12-26",
-    "lastChecked": "2026-12-28",
-    "tries": 3
-  },
-  {
     "name": "La Luna イヤーヒーター（リベルタ・耳を温める遮音ヒーター）",
     "genre": "health",
-    "note": "発売2026-01-28・9,900円。再検索でも実使用レビューは見つからず、プレス・ニュース記事のみ。効果の根拠も未確認",
+    "note": "発売2026-01-28・9,900円。3回目の再検索でも実使用レビューは見つからず、プレス・販売ページのみ。効果の根拠も未確認",
     "sources": [
       "https://www.smartwatchlife.jp/63069/",
       "https://www.gajeru.jp/articles/makuake-laluna-earheater/?locale=ja",
       "https://straightpress.jp/20260206/1526714"
     ],
     "firstSeen": "2026-12-27",
-    "lastChecked": "2026-12-28",
-    "tries": 2
+    "lastChecked": "2026-12-30",
+    "tries": 3
   },
   {
     "name": "MIZUNO SLEEP 深呼吸まくら O2",
@@ -86,6 +60,29 @@
     ],
     "firstSeen": "2026-12-29",
     "lastChecked": "2026-12-29",
+    "tries": 1
+  },
+  {
+    "name": "PLUSDEN 2in1モニターライト（カメラ内蔵・USB-C1本）",
+    "genre": "work",
+    "note": "roomieの1本のみ（使用期間の記載なし・10,500円）。半年以上の独立した使用レビューが必要",
+    "sources": [
+      "https://www.roomie.jp/2026/01/1685592/"
+    ],
+    "firstSeen": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "tries": 1
+  },
+  {
+    "name": "EDIFIER W320TN（仕事用ノイキャンイヤホン）",
+    "genre": "work",
+    "note": "個人ブログ1件（1年以上・マイク良好だが通話時の電池が2時間半→1時間20分に低下）のみ。第二の長期レビューが見つからない",
+    "sources": [
+      "https://note.com/numo00/n/nd91d5970d621",
+      "https://www.phileweb.com/sp/news/d-av/202308/30/58811.html"
+    ],
+    "firstSeen": "2026-12-30",
+    "lastChecked": "2026-12-30",
     "tries": 1
   }
 ]
