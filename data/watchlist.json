@@ -15,26 +15,27 @@
   {
     "name": "MIZUNO SLEEP 深呼吸まくら O2",
     "genre": "health",
-    "note": "16,500円。再検索でも楽天の購入者レビュー5件（4.4）とメーカー取材・Makuake・ITmediaの販促記事のみ。個人の長期実使用レビューが必要",
+    "note": "Impress「あとで買う」は筆者が未使用の紹介のみ。楽天5件（4.4）とメーカー取材・Makuakeの販促記事のほか、個人の長期実使用レビューは出ず",
     "sources": [
       "https://www.walkerplus.com/article/1341583/",
-      "https://www.makuake.com/project/mizuno_sleep5/"
+      "https://www.makuake.com/project/mizuno_sleep5/",
+      "https://dc.watch.impress.co.jp/docs/column/okajima/2095123.html"
     ],
     "firstSeen": "2026-12-27",
-    "lastChecked": "2026-12-29",
-    "tries": 2
+    "lastChecked": "2026-12-31",
+    "tries": 3
   },
   {
     "name": "Withings Lingo（市販の血糖バイオセンサー）",
     "genre": "health",
-    "note": "日本ストアに14,800円の掲載があるが、Withings公式サポートは米国のみと記載し食い違う。再検索でも日本での発売状況・日本語の実使用レビューは出ず",
+    "note": "再々検索でも日本での発売ニュース・日本語の実使用レビューは出ず。公式サポートは米国のみと記載、日本ストア掲載と食い違いのまま",
     "sources": [
       "https://www.withings.com/ja-jp/products/lingo",
       "https://techradar.com/health-fitness/i-tried-abbotts-new-cgm-lingo-for-two-weeks-and-heres-what-i-learned"
     ],
     "firstSeen": "2026-12-27",
-    "lastChecked": "2026-12-29",
-    "tries": 2
+    "lastChecked": "2026-12-31",
+    "tries": 3
   },
   {
     "name": "東芝 ZABOON TW-84GS4L（コンパクトなドラム式洗濯乾燥機）",
@@ -52,26 +53,27 @@
   {
     "name": "くらしのマーケット（整理収納アドバイザーの訪問片付け）",
     "genre": "service",
-    "note": "料金（1時間4,800〜5,500円）と事業者ページの口コミのみ。サービス名が分かる第三者の体験ブログ・記事がまだ見つからない",
+    "note": "3回目までに同じ。再検索でも事業者ページと公式マガジンのみ。サービス名が分かる第三者の体験ブログ・記事が必要",
     "sources": [
       "https://curama.jp/home-organizer/",
       "https://financial-field.com/living/entry-366851",
       "https://curama.jp/magazine/3005/"
     ],
     "firstSeen": "2026-12-29",
-    "lastChecked": "2026-12-29",
-    "tries": 1
+    "lastChecked": "2026-12-31",
+    "tries": 2
   },
   {
     "name": "PLUSDEN 2in1モニターライト（カメラ内蔵・USB-C1本）",
     "genre": "work",
-    "note": "roomieの1本のみ（使用期間の記載なし・10,500円）。半年以上の独立した使用レビューが必要",
+    "note": "Gizmodo・Lifehackerは製品貸与/PR記事で使用期間の記載なし（独立レビューではない）。半年以上の独立した使用レビューが必要",
     "sources": [
-      "https://www.roomie.jp/2026/01/1685592/"
+      "https://www.roomie.jp/2026/01/1685592/",
+      "https://www.gizmodo.jp/article/machi-ya-monitorlight-review-906368/"
     ],
     "firstSeen": "2026-12-30",
-    "lastChecked": "2026-12-30",
-    "tries": 1
+    "lastChecked": "2026-12-31",
+    "tries": 2
   },
   {
     "name": "EDIFIER W320TN（仕事用ノイキャンイヤホン）",

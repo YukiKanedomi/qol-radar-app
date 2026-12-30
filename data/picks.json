@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-30",
+    "lastUpdated": "2026-12-31",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11576,6 +11576,84 @@
         "https://forbesjapan.com/articles/detail/69145",
         "https://www.gizmodo.jp/article/logicool_mx_vertical_hands_on/",
         "https://review.kakaku.com/review/K0001083792/"
+      ]
+    },
+    {
+      "id": "sanwa-direct-electric-air-duster",
+      "name": "サンワダイレクト 電動エアダスター（ガス缶いらずの充電式）",
+      "genre": "gadget",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "ガス缶式から買い替えて、冬でも風が落ちず缶ごみも出ない。PC・掃除機のホコリ飛ばし用。音は大きく、細かい隙間やカメラには向かない",
+      "points": [
+        "USB-C充電で繰り返し使える。ガス缶のように寒い時期に風量・風圧が落ちず、空き缶のガス抜き処分も要らない。レビュアー（スタパ齋藤氏）はこの理由でガス式から買い替えている",
+        "GIGAZINEの計測では最大風速は秒速27m（ガス缶タイプは約16m）。逆さにしても吹け、火気の近くでも使えるとされる。機種は200-CDADE004（8,280円）、200-CD080（6,480円・約20分連続）などがある",
+        "弱点は、掃除機並みの駆動音、太いノズルでキーの隙間に入りにくいこと、風が荒くてカメラのセンサー掃除に向かないこと。kakakumagは風力がガス式より弱いと感じ、取りきれない汚れだけガス式を併用する案を出している"
+      ],
+      "tags": [
+        "エアダスター",
+        "掃除",
+        "PC周り",
+        "ごみ削減"
+      ],
+      "dateAdded": "2026-12-31",
+      "status": "new",
+      "sources": [
+        "http://gigazine.net/news/20251231-200-cdade004/",
+        "https://k-tai.watch.impress.co.jp/docs/column/stapa/2091363.html",
+        "https://kakakumag.com/houseware/?id=10498"
+      ]
+    },
+    {
+      "id": "sanwa-direct-400-mawb216-mini-mouse",
+      "name": "サンワダイレクト 超小型ワイヤレスマウス 400-MAWB216",
+      "genre": "gadget",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "約15gでマッチ箱ほどの超小型マウス。カバンに入れておく「お守り」向けで、普段使いの主力にはしない前提で選ぶ品",
+      "points": [
+        "約縦4.3×横3.6×厚さ0.88cm・約15g（カバー付きで約24g）。3,980円。Bluetooth2台＋USBドングル1台の計3台を切り替えられ、充電式で連続動作は約28時間",
+        "親指と薬指でつまむ持ち方の人なら、思ったより普通に使えたと複数のレビューが書く。ASCIIは「相棒というより助っ人」と位置づけている",
+        "弱点は、ホイールがなく「マジックホイールボタン」のスクロールに慣れが要ること、手のひらを乗せる持ち方には合わないこと。スタパ齋藤氏は長時間使うと疲れ、短時間の臨時利用向きとしている"
+      ],
+      "tags": [
+        "超小型マウス",
+        "持ち運び",
+        "出先作業",
+        "ノートPC"
+      ],
+      "dateAdded": "2026-12-31",
+      "status": "new",
+      "sources": [
+        "https://k-tai.watch.impress.co.jp/docs/column/stapa/2065471.html",
+        "https://ascii.jp/elem/000/004/256/4256748/",
+        "https://www.gizmodo.jp/article/sanwa-direct-400-mawb216bk/"
+      ]
+    },
+    {
+      "id": "anker-521-power-bank-fusion-45w",
+      "name": "Anker 521 Power Bank (PowerCore Fusion, 45W)",
+      "genre": "gadget",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "コンセントに直挿しできる充電器と、5,000mAhのモバイルバッテリーの1台2役。約1年使った人が、同じ形の後継が出れば買い替えたいと書くほど気に入った一台",
+      "points": [
+        "コンセント接続時は2ポート合計で最大45W。MacBook Airなどのノートも充電でき、外出時はそのまま抜いてバッテリーとして持ち出せる。約200gで、GIGAZINEの実測も203g",
+        "ギズモードの筆者は約1年使い、旧機種の10000mAh版にあった低電流モードがない点を惜しみつつ、出張や外作業で別のバッテリーを持たずに済むと評価。メーカーは500回充放電後も90%以上の容量を保つと説明（筆者の1年使用では目立った劣化なし）",
+        "弱点は容量と重さ。5,000mAhのため、iPhoneのフル充電は1回未満（Anker調べ）。バッテリー使用時は2ポートで最大18Wに下がり、ケーブルは付属しない。価格.comの満足度は3.29点（6件）と割れている"
+      ],
+      "tags": [
+        "充電器",
+        "モバイルバッテリー",
+        "1台2役",
+        "出張"
+      ],
+      "dateAdded": "2026-12-31",
+      "status": "new",
+      "sources": [
+        "https://www.gizmodo.jp/article/anker-mobile-powerbank/",
+        "https://www.gigazine.net/news/20221228-anker-521-power-bank/",
+        "https://review.kakaku.com/review/K0001497816/"
       ]
     }
   ]
