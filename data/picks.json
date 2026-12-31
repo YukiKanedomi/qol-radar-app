@@ -2,7 +2,7 @@
   "meta": {
     "title": "QOLレーダー",
     "description": "買ってよかった・QOL向上・時短・生活効率化アイテムの蓄積データ",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "genres": {
       "gadget": "ガジェット・便利家電",
       "housework": "家事・暮らしの効率化",
@@ -11654,6 +11654,33 @@
         "https://www.gizmodo.jp/article/anker-mobile-powerbank/",
         "https://www.gigazine.net/news/20221228-anker-521-power-bank/",
         "https://review.kakaku.com/review/K0001497816/"
+      ]
+    },
+    {
+      "id": "recute-hair-iron-rental",
+      "name": "ReCute（リキュート・ヘアアイロンのレンタルスポット）",
+      "genre": "service",
+      "trust": 2,
+      "priceTier": 1,
+      "blurb": "商業施設や駅のお化粧室に置かれたボックスから、アプリでヘアアイロンを借りられるサービス。雨や移動で崩れた前髪を、外出先で直せる",
+      "points": [
+        "アプリで場所と機種、使用中かどうかを確認し、ボックスのQRコードを読み取って借りる。使い終えたら状態を写真で送って返す。MAQUIAのブロガーは、前髪と顔まわりなら6〜7分で整い、熱いアイロンやコンセントを持ち歩かずに済んだと書いている",
+        "都度払いは10分385円（10分を超えると1分33円）、月額は1,650円で1回15分まで何度でも使える。2026年の日本サブスクリプションビジネス大賞でグランプリ。ルミネ・ららぽーと・アトレなどのほか、京都・札幌・北九州・広島にも広がっている",
+        "弱点は、設置がまだ関東の大型施設に偏ること。機種も施設ごとに違う（絹女やReFaなど）。独立した使用感の記事は少なく、設置数の最新の公式な数字も確認できなかった"
+      ],
+      "tags": [
+        "ヘアアイロン",
+        "シェアリング",
+        "外出",
+        "身だしなみ"
+      ],
+      "dateAdded": "2027-01-01",
+      "status": "new",
+      "sources": [
+        "https://maquia.hpplus.jp/blog/mina1_maquia/119893/",
+        "https://thebridge.jp/2026/04/recute-yamashita-momonaka-01booster",
+        "https://www.excite.co.jp/news/article/Prtimes_2025-05-07-144287-16/",
+        "https://netshop.impress.co.jp/e/2026/12/21/17164"
       ]
     }
   ]

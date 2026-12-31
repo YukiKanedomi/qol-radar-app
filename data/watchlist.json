@@ -1,18 +1,5 @@
 [
   {
-    "name": "La Luna イヤーヒーター（リベルタ・耳を温める遮音ヒーター）",
-    "genre": "health",
-    "note": "発売2026-01-28・9,900円。3回目の再検索でも実使用レビューは見つからず、プレス・販売ページのみ。効果の根拠も未確認",
-    "sources": [
-      "https://www.smartwatchlife.jp/63069/",
-      "https://www.gajeru.jp/articles/makuake-laluna-earheater/?locale=ja",
-      "https://straightpress.jp/20260206/1526714"
-    ],
-    "firstSeen": "2026-12-27",
-    "lastChecked": "2026-12-30",
-    "tries": 3
-  },
-  {
     "name": "MIZUNO SLEEP 深呼吸まくら O2",
     "genre": "health",
     "note": "Impress「あとで買う」は筆者が未使用の紹介のみ。楽天5件（4.4）とメーカー取材・Makuakeの販促記事のほか、個人の長期実使用レビューは出ず",
@@ -40,15 +27,15 @@
   {
     "name": "東芝 ZABOON TW-84GS4L（コンパクトなドラム式洗濯乾燥機）",
     "genre": "housework",
-    "note": "価格.com口コミ4件（1件は低評価）と家電Watchの記事のみ。再検索でもGS4Lの半年以上の独立レビューは出ず（後継GS5Lの口コミのみ）。乾燥はヒーター式",
+    "note": "3回目の再検索でも TW-84GS4L の半年以上の独立レビューは出ず（価格.com口コミと家電Watchのみ、後継GS5Lの口コミが別にある）。乾燥はヒーター式",
     "sources": [
       "https://www.watch.impress.co.jp/docs/series/itsmo/2079940.html",
       "https://review.kakaku.com/review/J0000045835/",
       "https://onihikaku.com/sentaku/wp/tw-84gs5_tw-84gs4/"
     ],
     "firstSeen": "2026-12-28",
-    "lastChecked": "2026-12-29",
-    "tries": 2
+    "lastChecked": "2027-01-01",
+    "tries": 3
   },
   {
     "name": "くらしのマーケット（整理収納アドバイザーの訪問片付け）",
@@ -78,13 +65,50 @@
   {
     "name": "EDIFIER W320TN（仕事用ノイキャンイヤホン）",
     "genre": "work",
-    "note": "個人ブログ1件（1年以上・マイク良好だが通話時の電池が2時間半→1時間20分に低下）のみ。第二の長期レビューが見つからない",
+    "note": "再検索でも公式ページと発売時の記事のみ。個人ブログ1件（電池劣化の記載あり）以外の長期レビューは出ず",
     "sources": [
       "https://note.com/numo00/n/nd91d5970d621",
       "https://www.phileweb.com/sp/news/d-av/202308/30/58811.html"
     ],
     "firstSeen": "2026-12-30",
-    "lastChecked": "2026-12-30",
+    "lastChecked": "2027-01-01",
+    "tries": 2
+  },
+  {
+    "name": "ホームサーブ（住宅設備修理のサブスク・月額590円から）",
+    "genre": "service",
+    "note": "2020年開始で新しさは薄い。運営発表の数字（35万件・更新率94%）とプレジデント記事のみで、利用者の体験談・独立した評価が見つからない。プランは電力会社ごとに違い範囲の確認が要る",
+    "sources": [
+      "https://president.jp/articles/-/108745",
+      "https://netshop.impress.co.jp/e/2025/12/08/15233",
+      "https://kyodonewsprwire.jp/release/202504016654"
+    ],
+    "firstSeen": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "tries": 1
+  },
+  {
+    "name": "Kimochi（公認心理師だけのオンラインカウンセリング）",
+    "genre": "health",
+    "note": "事業者のプレスと日本サブスクリプションビジネス大賞の記事のみ。利用者の体験談や独立した評価が見つからない",
+    "sources": [
+      "https://netshop.impress.co.jp/e/2025/12/08/15233",
+      "https://www.atpress.ne.jp/news/402448"
+    ],
+    "firstSeen": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "tries": 1
+  },
+  {
+    "name": "tenki.jp 登山天気（山の天気・雷危険度のアプリ）",
+    "genre": "service",
+    "note": "公式紹介とアプリストアの評価（3.6・1,309件）のみ。使用感の独立した記事がなく、新しさ・ニッチさも弱い",
+    "sources": [
+      "https://apps.apple.com/jp/app/id1144845642",
+      "https://netshop.impress.co.jp/e/2026/12/21/17164"
+    ],
+    "firstSeen": "2027-01-01",
+    "lastChecked": "2027-01-01",
     "tries": 1
   }
 ]
